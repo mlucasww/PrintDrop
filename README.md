@@ -314,6 +314,7 @@ These and the rest of the investigation are written up in [`docs/bugs.md`](docs/
 | [docs/auth.md](docs/auth.md) | Web UI login, NVS, Basic auth |
 | [docs/discovery.md](docs/discovery.md) | mDNS + LLMNR (`printdrop.local` / `printdrop`) |
 | [docs/ota.md](docs/ota.md) | Dual OTA slots, HTTP + SD-card update |
+| [docs/esp32-s3-geek.md](docs/esp32-s3-geek.md) | Running on the Waveshare ESP32-S3-GEEK (`printdrop_geek`) |
 
 ## Contributing
 
