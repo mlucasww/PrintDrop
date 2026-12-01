@@ -171,11 +171,11 @@ the network, OTA from the web UI (`docs/ota.md`) avoids the BOOT dance.
   `Media: SD Card`.
 - The card is read over SDIO, and macOS mounts the FAT32 partition
   **read-only**, as `USB_READ_ONLY=1` intends.
-- After the hash fix and NVS erase, the board was reflashed. Whether
-  `admin` / `printdrop` logs in has not been confirmed yet.
+- After the hash fix and NVS erase, `admin` / `printdrop` logs in.
+- Uploading a file through the web UI works.
 
-Not yet verified: uploading through the web UI, joining a station network,
-OTA, the button, or 40 MHz SDIO stability under sustained writes. The card
+Not yet verified: printing from an uploaded file, OTA, the button, or 40 MHz
+SDIO stability under sustained writes. The card
 used was a Raspberry Pi card (a 268 MB FAT32 `boot` partition plus a Linux
 partition), not a single-volume FAT32 card. Format the card as one FAT32
 volume (MBR) for real use.

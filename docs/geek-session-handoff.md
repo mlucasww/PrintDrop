@@ -22,13 +22,13 @@ are in [esp32-s3-geek.md](esp32-s3-geek.md).
 
 ## Open items
 
-1. **Confirm the login works** after the hash fix, then configure station
-   Wi-Fi and change the password.
+1. Done: the login works after the hash fix, and web UI upload works. Still
+   to do: change the default password if it hasn't been changed yet.
 2. **Use a proper card.** The inserted card is a Raspberry Pi card (FAT32
    `boot` plus a Linux partition). Reformat it as one FAT32 volume with MBR.
    That erases it, so ask the user first.
-3. **Test the full path:** upload through the web UI, check the file shows up
-   on the USB host, and print from it.
+3. **Test the printer side:** plug into the printer and print from a file
+   uploaded through the web UI.
 4. **Test 40 MHz SDIO under sustained writes.** If it is unstable, drop to
    `SDMMC_FREQ=20000000`. Only 40, 20, 10, 4 and 1 MHz pass the `config.h`
    guard.
@@ -36,7 +36,8 @@ are in [esp32-s3-geek.md](esp32-s3-geek.md).
    - The default hash in `env:printdrop` and `docs/auth.md` is not
      SHA-256(`printdrop`).
    - The shared `[env]` has no platform pin.
-   Candidates for a separate upstream PR.
+   Do not send these upstream: the user wants all work kept on their fork.
+   Mention them to the user and let them decide.
 6. Optional: use the LCD (ST7789, pins in esp32-s3-geek.md) for status such
    as the IP address. The GPIO7 backlight could also stand in for the missing
    LED.
